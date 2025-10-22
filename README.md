@@ -20,6 +20,7 @@ The following **required** functionality is completed:
 
 The following **additional** features are implemented:
 
+- [X] Averages can be viewed by timeframe (i.e. past week, month, 90 days)
 - [X] **Date Sorted Logs**
   - Dates can be attached to entries (including past dates!)
   - Entries are grouped by date within the RecyclerView
